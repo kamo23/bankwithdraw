@@ -1,0 +1,7 @@
+﻿@BankWithdrawalChallenge_HostAddress = http://localhost:5161
+
+GET {{BankWithdrawalChallenge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
